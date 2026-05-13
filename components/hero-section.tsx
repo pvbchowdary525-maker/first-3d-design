@@ -24,7 +24,7 @@ export function HeroSection() {
       {/* Right — 3D Spline scene (hidden on mobile) */}
       <div className="hidden md:block md:w-1/2 relative">
         <SplineScene
-          scene="https://my.spline.design/pixeltextsetcopycopy-ouyK8yizvacyrhkfNKAMmiTd-FAL/"
+          scene="https://app.spline.design/ui/bc940fce-95d2-4780-a3b7-66c39f2708e8"
           className="w-full h-full"
         />
 
